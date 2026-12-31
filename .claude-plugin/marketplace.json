@@ -1,0 +1,13 @@
+{
+  "name": "bemeloi",
+  "owner": {
+    "name": "מיכל פרייב - במלואי"
+  },
+  "plugins": [
+    {
+      "name": "habama-shelach",
+      "source": "./plugins/habama-shelach",
+      "description": "העוזרת של הקורס \"הבמה שלך\" של מיכל פרייב"
+    }
+  ]
+}
